@@ -1,0 +1,169 @@
+/* Food Detail Page Styles */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Product Image */
+.container > img {
+  width: 50%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.container > img:hover {
+  transform: scale(1.02);
+}
+
+/* Details Section */
+.details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Food Name */
+.name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-foreground, #1a1a1a);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* Favorite Heart */
+.favroit {
+  font-size: 1.75rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  display: inline-block;
+  margin-left: 0.5rem;
+}
+
+.favroit:hover {
+  transform: scale(1.2);
+}
+
+/* Star Rating */
+.star {
+
+  color: #f5a623;
+  font-size: 1.25rem;
+  letter-spacing: 0.1em;
+}
+
+/* Origins */
+.origins span {
+  display: inline-block;
+  background-color: var(--color-muted, #f3f4f6);
+  color: var(--color-muted-foreground, #6b7280);
+  padding: 0.375rem 0.875rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Tags */
+.tag span {
+  display: inline-block;
+  background-color: var(--color-primary, #4f46e5);
+  color: var(--color-primary-foreground, #ffffff);
+  padding: 0.375rem 0.875rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Cook Time */
+.coock-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-muted-foreground, #6b7280);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.coock-time span:first-child {
+  font-size: 1.25rem;
+}
+
+/* Price */
+.price span {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primary, #4f46e5);
+}
+
+/* Add to Cart Button */
+.details button {
+  margin-top: 1rem;
+  padding: 1rem 2.5rem;
+  background-color: var(--color-primary, #4f46e5);
+  color: var(--color-primary-foreground, #ffffff);
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(79, 70, 229, 0.3);
+  align-self: flex-start;
+}
+
+.details button:hover {
+  background-color: var(--color-primary, #4338ca);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(79, 70, 229, 0.4);
+}
+
+.details button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .container > img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .name {
+    font-size: 1.875rem;
+  }
+
+  .price span {
+    font-size: 1.5rem;
+  }
+
+  .details button {
+    width: 100%;
+    align-self: stretch;
+  }
+}

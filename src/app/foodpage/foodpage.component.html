@@ -1,0 +1,29 @@
+<div class="container">
+    <img [src]="food.imageUrl">
+
+
+    <div class="details">
+        <div class="header">
+            <span class="name">
+                {{food.name}}
+            </span>
+            <span class="favroit">❤️</span>
+            <span *ngFor="let star of getStartsArray(food)" class="star">★</span>
+            <div class="origins">
+                <span>{{food.origins}}</span>
+            </div>
+            <div class="tag">
+                <span>{{food.tags}}</span>
+            </div>
+
+            <div class="coock-time">
+                <span>⏱</span>{{food.coockTime}}
+            </div>
+            <div class="price">
+                <span>{{food.price | currency: 'INR'}}</span>
+            </div>
+        </div>
+        <button (click)="addToCart()">Add to Cart</button>
+    </div>
+
+</div>

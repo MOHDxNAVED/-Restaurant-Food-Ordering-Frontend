@@ -1,27 +1,119 @@
-# FoodConrnerFront
+# 🍔 Restaurant Food Ordering App
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.3.11.
+A responsive Food Ordering Web Application built using **Angular 13**, **TypeScript**, **HTML**, and **CSS**.
 
-## Development server
+This application allows users to browse food items, search for products, filter foods by tags, view detailed product information, and manage a shopping cart.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🚀 Features
 
-## Code scaffolding
+### Home Page
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+* Display all food items with:
 
-## Build
+  * Food Name
+  * Food Image
+  * Price
+  * Rating
+  * Tags
+  * like food
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+### Search Functionality
 
-## Running unit tests
+* Search food items by name.
+* Instant filtering of results.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### Tag-Based Filtering
 
-## Running end-to-end tests
+* Filter food items using categories/tags.
+* Quickly find foods from a specific category.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Food Details Page
 
-## Further help
+* View detailed information about a selected food item.
+* Large image preview.
+* Product description and pricing details.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+### Shopping Cart
+
+* Add products to cart.
+* Add multiple products to cart.
+* Increase or decrease product quantity.
+* Remove products from cart.
+* Automatic total price calculation.
+
+### Responsive Design
+
+* Mobile-friendly and responsive user interface.
+
+## 🛠️ Tech Stack
+
+* Angular 13
+* TypeScript
+* HTML5
+* CSS3
+* JavaScript
+
+## 📂 Project Setup
+
+### Clone the repository
+
+```bash
+git clone https://github.com/MOHDxNAVED/-Restaurant-Food-Ordering-Frontend.git
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the application
+
+```bash
+ng serve
+```
+
+Navigate to:
+
+```text
+http://localhost:4200
+```
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+* Home Page
+* Food Details Page
+* Cart Page
+
+## 🎯 Learning Outcomes
+
+Through this project, I practiced:
+
+* Angular Components
+* Angular Services
+* Data Binding
+* Routing
+* Dependency Injection
+* Reusable Components
+* Cart Management
+* Search and Filter Functionality
+* TypeScript Development
+
+## 🔮 Future Enhancements
+
+* User Authentication
+* Backend API Integration
+* Order Placement
+* Payment Gateway Integration
+* Wishlist Feature
+* Admin Dashboard
+
+## 👨‍💻 Author
+
+Mohd Naved
+
+Full Stack Developer
+
+Angular | NestJS | Node.js | PostgreSQL
